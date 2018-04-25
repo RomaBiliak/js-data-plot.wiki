@@ -1,4 +1,4 @@
-let plot = new Drow({'title':'Title'});
+`let plot = new Drow({'title':'Title'});
 	var data={
 		'graph_1':{'1':'3','2':'3','3':'2','3.5':'4','4':'5'},
 		'graph_2':{'1':'2','2':'2','3':'1','4':'4','6':'5','7':'2'},
@@ -152,3 +152,4 @@ let plot = new Drow({'title':'Title'});
 				'graph_2':'2',
 			}
 		});	
+`
